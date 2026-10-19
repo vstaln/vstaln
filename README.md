@@ -24,19 +24,6 @@
 
 </div>
 
-### other experiments
-
-**[noslop](https://github.com/vstaln/noslop) — an agent skill for prose that doesn't read like template AI.**
-Works like a linter, not a style guide: drafts plainly, then scans for slop tells (glue words, sermon closes, dash spam) *and* over-application tells (the new uniform telegraphic slop anti-slop rules create). Ships with `SKILL.md` for Claude Code, a `voice` hard-fail check, and evals with side-by-side drafts.
-Trigger: `noslop` · "write human"
-
-**[isthisaislop](https://github.com/vstaln/isthisaislop) — local, checkable slop detector.**
-Paste text → get *why* (quoted spans + pattern names), not a `% AI` score. Two lanes: deterministic regex (~40 patterns × 4 lanes) + `matches_ai_pile` resemblance calibrated at 1% FPR. Runs on-device (ONNX INT8, CPU). `pip install slopdet`.
-No authorship claims, every hit carries a verbatim quote.
-
-**[CalmFeed](https://github.com/vstaln/CalmFeed) — a browser extension that makes X less miserable for builders.**
-Asks why you're opening X, blurs what you asked it to filter (hostility, doom, rage bait — all opt-in), kicks you off when the timer hits zero. Visits stay in local storage, no servers. Manifest V3, no bundler. Load unpacked, paste a free Gemini key, start a session.
-
 <div align="center">
   <p>start small. extend anything.</p>
 </div>
